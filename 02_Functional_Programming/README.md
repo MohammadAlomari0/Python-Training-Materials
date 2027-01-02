@@ -112,3 +112,24 @@ Create a division calculator that asks the user for a numerator and a denominato
 cd task_2_4_unbreakable_calc
 python test_unbreakable_calc.py
 ```
+
+---
+
+## Mini Project
+
+### The Smart Student Grade Analyzer (Modules 01 & 02)
+
+**Scenario:** Build a modular, crash-proof terminal application for instructors to clean messy comma-separated exam scores, apply an optional bonus curve, calculate statistics, assign letter grades, and track how many students have been processed across the session.
+
+**What It Practices:**
+* **Module 01:** PEP 8 naming & constants, docstrings, type casting, string methods (`.strip()`, `.split()`, `.title()`, `.lower()`), operators, `input()`/`print()` & f-strings (`:.2f`), `if`/`elif`/`else`, `for` & `while` loops, `break` & `continue`.
+* **Module 02:** Modular functions (`def`), default & keyword arguments, multiple return values (tuple unpacking), LEGB scope (`global` & enclosing nested function), `lambda` with `filter()` & `map()`, and full exception handling (`try`/`except`/`else`/`finally`).
+
+* **Where to work:** Navigate to **[`01_smart_grade_analyzer`](./Projects/01_smart_grade_analyzer/)** and follow the step-by-step instructions in its **[`README.md`](./Projects/01_smart_grade_analyzer/README.md)**.
+
+**How to test your code:**
+
+```bash
+cd Projects/01_smart_grade_analyzer
+python3 test_grade_analyzer.py
+```
