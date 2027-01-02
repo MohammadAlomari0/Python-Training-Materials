@@ -27,12 +27,14 @@ This project combines **Module 01 (Foundations & Syntax)** and **Module 02 (Func
 
 Open [`grade_analyzer.py`](./grade_analyzer.py) and implement each point in order:
 
-### Point 1 — Global Constants & Session State
+### Point 1: Global Constants & Session State
+
 1. Keep the module docstring at the top of the file.
 2. Define a constant `PASSING_SCORE = 60.0`.
 3. Define a global counter `total_students_processed = 0`.
 
-### Point 2 — `parse_raw_scores(raw_input_str)` (`for` Loop + `try/except/else`)
+### Point 2: `parse_raw_scores(raw_input_str)` (`for` Loop + `try/except/else`)
+
 1. Create an empty list `parsed_scores = []`.
 2. Split `raw_input_str` by `","` and iterate over each piece with a `for` loop.
 3. Strip whitespace with `.strip()`. If the stripped string is empty, `continue` to the next item.
@@ -41,17 +43,20 @@ Open [`grade_analyzer.py`](./grade_analyzer.py) and implement each point in orde
    * In `else`: append the float to `parsed_scores`.
 5. Return `parsed_scores`.
 
-### Point 3 — `clean_and_curve_scores(scores, curve_bonus=5.0)` (Default Parameter + `filter` & `map` with `lambda`)
+### Point 3: `clean_and_curve_scores(scores, curve_bonus=5.0)` (Default Parameter + `filter` & `map` with `lambda`)
+
 1. Use `filter()` with a `lambda` expression to keep only scores between `0.0` and `100.0` inclusive (`0.0 <= s <= 100.0`).
 2. Use `map()` with a `lambda` expression to add `curve_bonus` to each valid score, capped at `100.0` (`min(s + curve_bonus, 100.0)`).
 3. Return the resulting list `curved_scores`.
 
-### Point 4 — `calculate_statistics(scores)` (`ZeroDivisionError` + Multiple Return Values)
+### Point 4: `calculate_statistics(scores)` (`ZeroDivisionError` + Multiple Return Values)
+
 1. Wrap the average calculation (`sum(scores) / len(scores)`) in a `try / except ZeroDivisionError` block:
    * If `ZeroDivisionError` occurs (empty list), print `"Error: No valid scores available to calculate an average."` and return `0.0, 0.0, 0.0`.
 2. Otherwise, compute `highest = max(scores)` and `lowest = min(scores)`, and return all three values: `average, highest, lowest`.
 
-### Point 5 — `determine_grade(average, passing_score=PASSING_SCORE)` (`if`/`elif`/`else`)
+### Point 5: `determine_grade(average, passing_score=PASSING_SCORE)` (`if`/`elif`/`else`)
+
 1. Assign a letter grade using `if / elif / else`:
    * `>= 90` → `"A"`
    * `>= 80` → `"B"`
@@ -61,7 +66,8 @@ Open [`grade_analyzer.py`](./grade_analyzer.py) and implement each point in orde
 2. Set `status = "PASSED"` if `average >= passing_score` else `"FAILED"`.
 3. Return both values: `letter_grade, status`.
 
-### Point 6 — `record_student_report(student_name, average, letter_grade, status)` (`global` + Enclosing Scope)
+### Point 6: `record_student_report(student_name, average, letter_grade, status)` (`global` + Enclosing Scope)
+
 1. Declare `global total_students_processed` and increment it by `1` (`total_students_processed += 1`).
 2. Create an enclosing-scope variable:
    `report_header = f"--- Student Report #{total_students_processed}: {student_name.strip().title()} ---"`
@@ -70,7 +76,8 @@ Open [`grade_analyzer.py`](./grade_analyzer.py) and implement each point in orde
    * `f"Average Score: {average:.2f} | Grade: {letter_grade} | Status: {status}"`
 4. Call `print_summary()`.
 
-### Point 7 — `main()` Interactive Session Loop (`while`, `break`, Keyword Argument, `finally`)
+### Point 7: `main()` Interactive Session Loop (`while`, `break`, Keyword Argument, `finally`)
+
 1. Run an infinite `while True:` loop:
    * Prompt: `student_name = input("Enter student name (or 'quit' to exit): ")`
    * If `student_name.strip().lower() == "quit"`:

@@ -115,13 +115,14 @@ python test_unbreakable_calc.py
 
 ---
 
-## Mini Project
+## Mini Projects
 
-### The Smart Student Grade Analyzer (Modules 01 & 02)
+### Project 1: The Smart Student Grade Analyzer (Modules 01 & 02)
 
 **Scenario:** Build a modular, crash-proof terminal application for instructors to clean messy comma-separated exam scores, apply an optional bonus curve, calculate statistics, assign letter grades, and track how many students have been processed across the session.
 
 **What It Practices:**
+
 * **Module 01:** PEP 8 naming & constants, docstrings, type casting, string methods (`.strip()`, `.split()`, `.title()`, `.lower()`), operators, `input()`/`print()` & f-strings (`:.2f`), `if`/`elif`/`else`, `for` & `while` loops, `break` & `continue`.
 * **Module 02:** Modular functions (`def`), default & keyword arguments, multiple return values (tuple unpacking), LEGB scope (`global` & enclosing nested function), `lambda` with `filter()` & `map()`, and full exception handling (`try`/`except`/`else`/`finally`).
 
@@ -132,4 +133,26 @@ python test_unbreakable_calc.py
 ```bash
 cd Projects/01_smart_grade_analyzer
 python3 test_grade_analyzer.py
+```
+
+---
+
+### Project 2: The Smart Banking & Transaction Engine (Challenge — Modules 01 & 02)
+
+**Scenario:** Level up by building a PIN-protected, crash-proof banking CLI with dynamic fee calculator closures, single deposits/withdrawals, a batch deposit pipeline using higher-order callback functions, multi-variable global state tracking, and formatted account statements.
+
+**What Makes It Harder:**
+
+* **Closures (Function Factories):** `create_fee_calculator(rate, min_fee)` returns a customized fee calculation function remembering enclosing parameters.
+* **Custom Higher-Order Pipelines:** `apply_transaction_pipeline(amounts, validator_fn, transform_fn)` accepts two callback functions and chains `filter()` + `map()`.
+* **PIN Lockout & Multi-Branch CLI:** Enforces a 3-attempt 4-digit PIN check and a 5-option interactive menu with full `try`/`except`/`else`/`finally` recovery.
+* **Multi-Variable Global State & 4-Tuple Unpacking:** Tracks `account_balance`, `total_fees_collected`, and `transaction_count` accurately across single and batch operations.
+
+* **Where to work:** Navigate to **[`02_smart_banking_engine`](./Projects/02_smart_banking_engine/)** and follow the step-by-step instructions in its **[`README.md`](./Projects/02_smart_banking_engine/README.md)**.
+
+**How to test your code:**
+
+```bash
+cd Projects/02_smart_banking_engine
+python3 test_banking_engine.py
 ```
